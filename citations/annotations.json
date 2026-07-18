@@ -1,0 +1,716 @@
+{
+  "meta": {
+    "group_id": 5839766,
+    "parent_attach_key": "XHKBYF6I",
+    "fetched": "2026-07-15",
+    "source": "Zotero Web API"
+  },
+  "counts": {
+    "total": 100,
+    "yellow": 13,
+    "green": 47,
+    "blue": 40
+  },
+  "annotations": [
+    {
+      "key": "GJ97JGL4",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "260",
+      "page_index": 258
+    },
+    {
+      "key": "WZTCY5WA",
+      "text": "Lot sizing",
+      "color": "#ffd400",
+      "page": "257",
+      "page_index": 255
+    },
+    {
+      "key": "6RP6C8Z3",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "250",
+      "page_index": 248
+    },
+    {
+      "key": "MEHPMU36",
+      "text": "Revenue Management",
+      "color": "#ffd400",
+      "page": "247",
+      "page_index": 245
+    },
+    {
+      "key": "BL3GL4V9",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "237",
+      "page_index": 236
+    },
+    {
+      "key": "C9QCNCHX",
+      "text": "Transportation planning",
+      "color": "#ffd400",
+      "page": "237",
+      "page_index": 236
+    },
+    {
+      "key": "N2KBNSMP",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "227",
+      "page_index": 227
+    },
+    {
+      "key": "IMP6N6KW",
+      "text": "Location planning",
+      "color": "#ffd400",
+      "page": "227",
+      "page_index": 227
+    },
+    {
+      "key": "7X9L6VL4",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "220",
+      "page_index": 221
+    },
+    {
+      "key": "D2WTMD3J",
+      "text": "Fleet sizing",
+      "color": "#ffd400",
+      "page": "219",
+      "page_index": 220
+    },
+    {
+      "key": "Z56XT62U",
+      "text": "Proposed solution",
+      "color": "#5fb236",
+      "page": "212",
+      "page_index": 214
+    },
+    {
+      "key": "IN96Z43E",
+      "text": "Covering location planning",
+      "color": "#ffd400",
+      "page": "211",
+      "page_index": 213
+    },
+    {
+      "key": "QDRG8FPA",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "206",
+      "page_index": 210
+    },
+    {
+      "key": "DF7EYRCY",
+      "text": "Reference to further implementation examples",
+      "color": "#5fb236",
+      "page": "204",
+      "page_index": 208
+    },
+    {
+      "key": "WI95EF4T",
+      "text": "Solution of Case Study 8",
+      "color": "#5fb236",
+      "page": "200",
+      "page_index": 204
+    },
+    {
+      "key": "B2IJAN26",
+      "text": "Accessing model and data files",
+      "color": "#5fb236",
+      "page": "196",
+      "page_index": 200
+    },
+    {
+      "key": "NDVMSCUS",
+      "text": "Overview and use cases",
+      "color": "#5fb236",
+      "page": "195",
+      "page_index": 199
+    },
+    {
+      "key": "NDUFQICI",
+      "text": "Flow control with ILOG Script",
+      "color": "#ffd400",
+      "page": "193",
+      "page_index": 197
+    },
+    {
+      "key": "MW65HUHY",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "189",
+      "page_index": 193
+    },
+    {
+      "key": "FCD2GBJB",
+      "text": "Solution of Case Study 7",
+      "color": "#5fb236",
+      "page": "186",
+      "page_index": 190
+    },
+    {
+      "key": "558AVYXL",
+      "text": "Runtime measurement and CPLEX settings",
+      "color": "#5fb236",
+      "page": "183",
+      "page_index": 187
+    },
+    {
+      "key": "T973SQBQ",
+      "text": "Pre- and Postprocessing with IBM ILOG Script",
+      "color": "#5fb236",
+      "page": "181",
+      "page_index": 185
+    },
+    {
+      "key": "6Y8IPSPZ",
+      "text": "Reading from CSV files",
+      "color": "#2ea8e5",
+      "page": "176",
+      "page_index": 180
+    },
+    {
+      "key": "IKVF3NLM",
+      "text": "Reading from and writing to text files",
+      "color": "#2ea8e5",
+      "page": "174",
+      "page_index": 178
+    },
+    {
+      "key": "KUYZKI7A",
+      "text": "Input and output with IBM ILOG Script",
+      "color": "#5fb236",
+      "page": "174",
+      "page_index": 178
+    },
+    {
+      "key": "VZHXXVVU",
+      "text": "Selected features of IBM ILOG Script",
+      "color": "#ffd400",
+      "page": "173",
+      "page_index": 177
+    },
+    {
+      "key": "WTKZ6RIC",
+      "text": "Output in the Relaxations tab, Engine log tab, Solutions tab, and Problem browser",
+      "color": "#2ea8e5",
+      "page": "161",
+      "page_index": 166
+    },
+    {
+      "key": "JMQC7HMA",
+      "text": "Output in the Conflicts tab",
+      "color": "#2ea8e5",
+      "page": "160",
+      "page_index": 165
+    },
+    {
+      "key": "2ZYYLGT6",
+      "text": "Conflicts and relaxations",
+      "color": "#5fb236",
+      "page": "160",
+      "page_index": 165
+    },
+    {
+      "key": "KZHRUA4H",
+      "text": "Modeling piecewise linear functions by linear constraints",
+      "color": "#2ea8e5",
+      "page": "153",
+      "page_index": 158
+    },
+    {
+      "key": "MK9RRVSZ",
+      "text": "General piecewise linear functions",
+      "color": "#2ea8e5",
+      "page": "150",
+      "page_index": 155
+    },
+    {
+      "key": "B9S82EXH",
+      "text": "Special case: step functions",
+      "color": "#2ea8e5",
+      "page": "148",
+      "page_index": 153
+    },
+    {
+      "key": "BYXSTLZD",
+      "text": "Piecewise linear functions",
+      "color": "#5fb236",
+      "page": "147",
+      "page_index": 152
+    },
+    {
+      "key": "QMBD4WS6",
+      "text": "Counting sums",
+      "color": "#2ea8e5",
+      "page": "146",
+      "page_index": 151
+    },
+    {
+      "key": "B43N3BJZ",
+      "text": "Conversion of logical operations into linear constraints",
+      "color": "#2ea8e5",
+      "page": "144",
+      "page_index": 149
+    },
+    {
+      "key": "57X6R32M",
+      "text": "Example of using \"==\" as a logical versus relational operator",
+      "color": "#2ea8e5",
+      "page": "143",
+      "page_index": 148
+    },
+    {
+      "key": "JAMCQ6HK",
+      "text": "Modeling with logical operators",
+      "color": "#2ea8e5",
+      "page": "141",
+      "page_index": 146
+    },
+    {
+      "key": "FV53UVUE",
+      "text": "Logical operators in OPL",
+      "color": "#2ea8e5",
+      "page": "137",
+      "page_index": 142
+    },
+    {
+      "key": "GCPGZL36",
+      "text": "Modeling with logical operations",
+      "color": "#5fb236",
+      "page": "137",
+      "page_index": 142
+    },
+    {
+      "key": "N36NBWTJ",
+      "text": "Selected features of OPL and CPLEX Optimization Studio",
+      "color": "#ffd400",
+      "page": "135",
+      "page_index": 140
+    },
+    {
+      "key": "IYMMVEY8",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "131",
+      "page_index": 137
+    },
+    {
+      "key": "8SMSQXZJ",
+      "text": "Solution of Case Study 5",
+      "color": "#5fb236",
+      "page": "127",
+      "page_index": 133
+    },
+    {
+      "key": "WXPRKYWC",
+      "text": "Connecting spreadsheet files",
+      "color": "#5fb236",
+      "page": "123",
+      "page_index": 129
+    },
+    {
+      "key": "HZKC724K",
+      "text": "Tuples",
+      "color": "#5fb236",
+      "page": "122",
+      "page_index": 128
+    },
+    {
+      "key": "2M85NJL5",
+      "text": "Sets",
+      "color": "#5fb236",
+      "page": "122",
+      "page_index": 128
+    },
+    {
+      "key": "BMTLCJSB",
+      "text": "Arrays",
+      "color": "#5fb236",
+      "page": "121",
+      "page_index": 127
+    },
+    {
+      "key": "JMLU8DCM",
+      "text": "Basic model parameters",
+      "color": "#5fb236",
+      "page": "120",
+      "page_index": 126
+    },
+    {
+      "key": "HSYCRI4T",
+      "text": "Explicit initialization in data files",
+      "color": "#5fb236",
+      "page": "118",
+      "page_index": 124
+    },
+    {
+      "key": "HBKCTAKQ",
+      "text": "Internal and external data initialization",
+      "color": "#5fb236",
+      "page": "115",
+      "page_index": 121
+    },
+    {
+      "key": "N4QH8UNE",
+      "text": "Separating model and data",
+      "color": "#ffd400",
+      "page": "113",
+      "page_index": 119
+    },
+    {
+      "key": "XSFV7ZXK",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "109",
+      "page_index": 116
+    },
+    {
+      "key": "APE3TPIY",
+      "text": "Runtime comparison between matrix and tuple modeling for large data sets",
+      "color": "#2ea8e5",
+      "page": "107",
+      "page_index": 114
+    },
+    {
+      "key": "KY6VNFH2",
+      "text": "Modeling by a tuple set",
+      "color": "#2ea8e5",
+      "page": "105",
+      "page_index": 112
+    },
+    {
+      "key": "Q7G9PS83",
+      "text": "Modeling by a matrix",
+      "color": "#2ea8e5",
+      "page": "103",
+      "page_index": 110
+    },
+    {
+      "key": "5CIIQ589",
+      "text": "Solution of Case Study 4: Efficient modeling of sparse matrices by tuple sets",
+      "color": "#5fb236",
+      "page": "102",
+      "page_index": 109
+    },
+    {
+      "key": "Q96DXZ7N",
+      "text": "Efficient and inefficient modeling of linked tuple sets",
+      "color": "#2ea8e5",
+      "page": "99",
+      "page_index": 106
+    },
+    {
+      "key": "3DK9VBQ7",
+      "text": "Efficient access structures",
+      "color": "#2ea8e5",
+      "page": "97",
+      "page_index": 104
+    },
+    {
+      "key": "3EDXGLRM",
+      "text": "Slicing",
+      "color": "#2ea8e5",
+      "page": "95",
+      "page_index": 102
+    },
+    {
+      "key": "PKT6NX7L",
+      "text": "Efficient modeling with tuple sets",
+      "color": "#5fb236",
+      "page": "95",
+      "page_index": 102
+    },
+    {
+      "key": "Z9W7C4D6",
+      "text": "Tuple sets in IBM ILOG Script",
+      "color": "#2ea8e5",
+      "page": "93",
+      "page_index": 100
+    },
+    {
+      "key": "B3NLXH34",
+      "text": "Linking tuple sets",
+      "color": "#2ea8e5",
+      "page": "91",
+      "page_index": 98
+    },
+    {
+      "key": "F9Q7N483",
+      "text": "Key attributes",
+      "color": "#2ea8e5",
+      "page": "89",
+      "page_index": 96
+    },
+    {
+      "key": "K7BPAPNV",
+      "text": "Decision variables",
+      "color": "#2ea8e5",
+      "page": "88",
+      "page_index": 95
+    },
+    {
+      "key": "MI7D33YY",
+      "text": "Initialization",
+      "color": "#2ea8e5",
+      "page": "86",
+      "page_index": 93
+    },
+    {
+      "key": "3BRCPV7Y",
+      "text": "Tuple sets",
+      "color": "#5fb236",
+      "page": "85",
+      "page_index": 92
+    },
+    {
+      "key": "6JA6VAXV",
+      "text": "Tuples in IBM ILOG Script",
+      "color": "#5fb236",
+      "page": "83",
+      "page_index": 90
+    },
+    {
+      "key": "2BDKJUJU",
+      "text": "Linking tuples",
+      "color": "#5fb236",
+      "page": "82",
+      "page_index": 89
+    },
+    {
+      "key": "BZT65XHL",
+      "text": "Definition, declaration, and initialization",
+      "color": "#5fb236",
+      "page": "81",
+      "page_index": 88
+    },
+    {
+      "key": "2A6EMUFF",
+      "text": "Tuple",
+      "color": "#ffd400",
+      "page": "80",
+      "page_index": 87
+    },
+    {
+      "key": "IDZAIKKF",
+      "text": "Modeling with tuples",
+      "color": "#ffd400",
+      "page": "79",
+      "page_index": 86
+    },
+    {
+      "key": "3BZZJUA7",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "76",
+      "page_index": 84
+    },
+    {
+      "key": "F9I3RB23",
+      "text": "Solution of Case Study 4",
+      "color": "#5fb236",
+      "page": "74",
+      "page_index": 82
+    },
+    {
+      "key": "KZT3WU7R",
+      "text": "Definition of customized functions",
+      "color": "#2ea8e5",
+      "page": "73",
+      "page_index": 81
+    },
+    {
+      "key": "5RAXE6M4",
+      "text": "String processing",
+      "color": "#2ea8e5",
+      "page": "71",
+      "page_index": 79
+    },
+    {
+      "key": "AXZNR7Q5",
+      "text": "Properties and functions of ranges, arrays, and sets",
+      "color": "#2ea8e5",
+      "page": "70",
+      "page_index": 78
+    },
+    {
+      "key": "6QN7W3HM",
+      "text": "Mathematical operators and functions",
+      "color": "#2ea8e5",
+      "page": "68",
+      "page_index": 76
+    },
+    {
+      "key": "VNQ2WDZ4",
+      "text": "Control structures",
+      "color": "#2ea8e5",
+      "page": "66",
+      "page_index": 74
+    },
+    {
+      "key": "L375TGYC",
+      "text": "Other language elements",
+      "color": "#5fb236",
+      "page": "66",
+      "page_index": 74
+    },
+    {
+      "key": "SLGWZ74Z",
+      "text": "OPL data elements and IBM ILOG script variables",
+      "color": "#5fb236",
+      "page": "64",
+      "page_index": 72
+    },
+    {
+      "key": "QJWYIKE5",
+      "text": "Structure and basic language elements of IBM ILOG Script",
+      "color": "#5fb236",
+      "page": "62",
+      "page_index": 70
+    },
+    {
+      "key": "VFEY6NPI",
+      "text": "Introduction to IBM ILOG Script",
+      "color": "#ffd400",
+      "page": "61",
+      "page_index": 69
+    },
+    {
+      "key": "RBVQINZT",
+      "text": "Exercises",
+      "color": "#5fb236",
+      "page": "58",
+      "page_index": 66
+    },
+    {
+      "key": "59JZ8QF4",
+      "text": "Solution of Case Study 2",
+      "color": "#5fb236",
+      "page": "56",
+      "page_index": 64
+    },
+    {
+      "key": "QUCAVNPU",
+      "text": "The forall-quantifier",
+      "color": "#5fb236",
+      "page": "54",
+      "page_index": 62
+    },
+    {
+      "key": "3V2B4DNL",
+      "text": "Other aggregate operators",
+      "color": "#2ea8e5",
+      "page": "52",
+      "page_index": 60
+    },
+    {
+      "key": "AB8AI2BD",
+      "text": "Summation",
+      "color": "#2ea8e5",
+      "page": "51",
+      "page_index": 59
+    },
+    {
+      "key": "INR8VV3H",
+      "text": "Aggregate operators",
+      "color": "#5fb236",
+      "page": "51",
+      "page_index": 59
+    },
+    {
+      "key": "3TT27FF2",
+      "text": "Set operations and functions for sets",
+      "color": "#2ea8e5",
+      "page": "49",
+      "page_index": 57
+    },
+    {
+      "key": "GY2YNT3M",
+      "text": "Ordered sets",
+      "color": "#2ea8e5",
+      "page": "48",
+      "page_index": 56
+    },
+    {
+      "key": "7ZITANNQ",
+      "text": "Index sets",
+      "color": "#2ea8e5",
+      "page": "48",
+      "page_index": 56
+    },
+    {
+      "key": "CD7I99F2",
+      "text": "Further options for initializing sets",
+      "color": "#2ea8e5",
+      "page": "47",
+      "page_index": 55
+    },
+    {
+      "key": "TLIPY85D",
+      "text": "Declaration and explicit initialization of sets",
+      "color": "#2ea8e5",
+      "page": "46",
+      "page_index": 54
+    },
+    {
+      "key": "L8P9UBYR",
+      "text": "Sets",
+      "color": "#5fb236",
+      "page": "46",
+      "page_index": 54
+    },
+    {
+      "key": "6VQDMZVJ",
+      "text": "Placeholders and filters",
+      "color": "#2ea8e5",
+      "page": "46",
+      "page_index": 54
+    },
+    {
+      "key": "C8DQCLBI",
+      "text": "Further possibilities for initializing arrays",
+      "color": "#2ea8e5",
+      "page": "44",
+      "page_index": 52
+    },
+    {
+      "key": "UAZSJS9U",
+      "text": "Multidimensional arrays",
+      "color": "#2ea8e5",
+      "page": "43",
+      "page_index": 51
+    },
+    {
+      "key": "LL72H9JU",
+      "text": "Arrays of decision variables",
+      "color": "#2ea8e5",
+      "page": "42",
+      "page_index": 50
+    },
+    {
+      "key": "WQ9XQZD4",
+      "text": "Declaration and explicit initialization of arrays and array access",
+      "color": "#2ea8e5",
+      "page": "41",
+      "page_index": 49
+    },
+    {
+      "key": "2576VTY5",
+      "text": "Arrays",
+      "color": "#5fb236",
+      "page": "41",
+      "page_index": 49
+    },
+    {
+      "key": "KHDXUB3B",
+      "text": "Ranges",
+      "color": "#5fb236",
+      "page": "40",
+      "page_index": 48
+    }
+  ]
+}
